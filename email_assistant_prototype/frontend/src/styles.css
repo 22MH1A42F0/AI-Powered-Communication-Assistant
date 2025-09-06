@@ -1,0 +1,16 @@
+
+body { margin:0; font-family: Arial, Helvetica, sans-serif; background:#f5f7fb; }
+.header{ background:#0b74de; color:white; padding:12px 20px;}
+.container{ display:grid; grid-template-columns: 260px 1fr 360px; gap:16px; padding:16px; }
+.sidebar{ background:white; padding:12px; border-radius:6px; }
+.main{ background:white; padding:12px; border-radius:6px; }
+.detail{ background:white; padding:12px; border-radius:6px; }
+.email-list table{ width:100%; border-collapse:collapse; }
+.email-list th, .email-list td{ text-align:left; padding:8px; border-bottom:1px solid #eee; }
+.email-list tr:hover{ background:#fafafa; cursor:pointer; }
+.email-list tr.urgent{ background:#fff4f4; }
+.kpis{ display:flex; gap:8px; margin-bottom:12px; }
+.kpi{ flex:1; background:#f0f6ff; padding:10px; border-radius:6px; text-align:center; }
+.email-detail .body{ background:#fafafa; padding:8px; border-radius:4px; margin:8px 0; }
+.email-detail textarea{ width:100%; padding:8px; border-radius:4px; border:1px solid #ddd; }
+.list-header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
